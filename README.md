@@ -1,7 +1,7 @@
 ### Hi there 👋
-[![ato lash's github stats](https://github-readme-stats.atola.sh/api?username=hal-shu-sato&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)  
-[![Top Langs](https://github-readme-stats.atola.sh/api/top-langs/?username=hal-shu-sato)](https://github.com/anuraghazra/github-readme-stats)  
-[![ato lash's wakatime stats](https://github-readme-stats.atola.sh/api/wakatime?username=hal_shu_sato)](https://github.com/anuraghazra/github-readme-stats)
+[![ato lash's github stats](https://github-stats-extended.vercel.app/api?username=hal-shu-sato&show_icons=true)](https://github.com/stats-organization/github-stats-extended)  
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=hal-shu-sato)](https://github.com/stats-organization/github-stats-extended)  
+[![ato lash's wakatime stats](https://github-stats-extended.vercel.app/api/wakatime?username=hal_shu_sato)](https://github.com/stats-organization/github-stats-extended)
 
 <!--
 **hal-shu-sato/hal-shu-sato** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
